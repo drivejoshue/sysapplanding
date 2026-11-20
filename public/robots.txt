@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sysapp.com.mx/sitemap.xml
